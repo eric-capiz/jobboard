@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T08:31:17.791Z",
+  "generatedAt": "2026-12-23T11:58:52.527Z",
   "counts": {
     "companies": 402,
     "live": 133,
-    "rejected": 328857,
-    "verifications": 2136
+    "rejected": 338711,
+    "verifications": 2112
   },
   "liveJobs": 114,
   "jobs": [
